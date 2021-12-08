@@ -30,7 +30,7 @@ See [here](README.HOW_DOES_IT_WORK.md).
 
 ## 3. How to build?
 
-If you don't want to compile it yourself, you can also go to the [release page](https://github.com/bitcookies/winrar-keygen/releases/) to get `winrar-keygen.exe`.
+If you don't want to compile it yourself, you can also go to the [release](https://github.com/bitcookies/winrar-keygen/releases/) page to get `winrar-keygen.exe`.
 
 ### 3.1 Prerequisites
 
