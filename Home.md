@@ -49,7 +49,7 @@ Go to `keygen/info.json` and click on the edit button to edit the file.
 
 ![step-2](https://github.com/bitcookies/winrar-keygen/blob/master/assets/actions-step-2.png)
 
-You can see：
+You can see:
 
 ```json
 {
@@ -70,6 +70,8 @@ You can modify the values corresponding to `text1` and `text2`
 It is important to note that `test1` and `test2` are **ANSI-encoded string, without null-terminator.**
 
 Once you have finished making changes, click the **Commit changes** button and Github Actions will start automatically.
+
+If Github Actions does not start automatically, you will need to click on the Actions page to **allow this workflows to run**, then modify and commit `keygen/info.json` again.
 
 ### 3.3 Download key
 
