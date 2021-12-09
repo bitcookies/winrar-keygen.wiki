@@ -142,6 +142,8 @@ Example:
         winrar-keygen.exe "Github" "Github.com"
   or:
         winrar-keygen.exe "Github" "Github.com" > rarreg.key
+  or:
+        winrar-keygen.exe "Github" "Github.com" > rarreg.key | out-file -encoding ascii rarreg.key
 ```
 
 ![Terminal](https://github.com/bitcookies/winrar-keygen/blob/master/assets/terminal.png)
